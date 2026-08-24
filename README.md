@@ -1,5 +1,13 @@
+Live projects:
+1. [personal website / portfolio](https://sklawik.pl) (repo private)
 
+2. [local llm chat](https://blue-mushroom-0b2505710.7.azurestaticapps.net/) ( [view repository](https://github.com/sklawik/chatgpt-clone) )
 
+4. [NextJS Business Landing Page (archive)  ](https://archive-barbershop.sklawik.pl/) (repo private)
+
+   
+  
+   
 ### 🛠 Tech Stack & Tools
 
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white)
