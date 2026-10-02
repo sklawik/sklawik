@@ -1,7 +1,7 @@
 Live projects:
 1. [personal website / portfolio](https://sklawik.pl)   (repo private) | NextJS, PrismaDB, jwt, fail2ban |
 
-2. [local llm chat](https://blue-mushroom-0b2505710.7.azurestaticapps.net/) ( [view repository](https://github.com/sklawik/chatgpt-clone) ) | Azure, AI, NextJS |
+2. [local llm chat](https://github.com/sklawik/chatgpt-clone) ( [view repository](https://github.com/sklawik/chatgpt-clone) ) | Azure, AI, NextJS |
 
 4. [NextJS Business Landing Page (archive)  ](https://archive-barbershop.sklawik.pl/) (repo private) | NextJS, Google, TailwindCSS |
 
